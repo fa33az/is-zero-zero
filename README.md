@@ -34,7 +34,7 @@ Below is the detailed breakdown of the 20 supported prover strategies:
 * **Peano Axiomatic Induction**: Models natural numbers under Peano Axioms where zero is represented as the initial element (which has no successor), asserting the reflexivity of the equality relation on this base case.
 
 ### 2. Propositional & Boolean Logic (logical.py)
-* **Bitwise Operator Identity**: Tests low-level binary operator identity. Asserts that $0 \ \& \ 0 = 0$, $0 \ | \ 0 = 0$, $0 \oplus 0 = 0$, and the two's complement negation $\sim(-1)$ all yield numerical zero.
+* **Bitwise Operator Identity**: Tests low-level binary operator identity. Asserts that `0 & 0 = 0`, `0 | 0 = 0`, `0 ^ 0 = 0`, and the two's complement negation `~(-1)` all yield numerical zero.
 * **Boolean Representation**: Verifies that Python's `False` behaves as a subclass of `int` equivalent to `0`, asserting boolean reflexivity (`False == False`).
 * **De Morgan Boolean Negation**: Proves De Morgan's Laws ($\neg(A \lor B) \equiv \neg A \land \neg B$) using boolean inputs that resolve to logical false.
 
@@ -44,7 +44,7 @@ Below is the detailed breakdown of the 20 supported prover strategies:
 * **Integer Hash Invariance**: Verifies the Python hashing protocol where `hash(0)` must return `0` consistently.
 
 ### 4. Floating-Point & IEEE-754 (floating_point.py)
-* **Negative Zero Equivalence**: Sesuai dengan spesifikasi IEEE-754, floating-point numbers have distinct binary representations for $+0.0$ (sign bit `0`) and $-0.0$ (sign bit `1`). The prover unpacks these representations at the binary level and verifies that the CPU evaluates them as equal.
+* **Negative Zero Equivalence**: In accordance with the IEEE-754 specification, floating-point numbers have distinct binary representations for `+0.0` (sign bit `0`) and `-0.0` (sign bit `1`). The prover unpacks these representations at the binary level and verifies that the CPU evaluates them as equal.
 * **Machine Epsilon Underflow Bound**: Proves rounding bounds at the double-precision level (machine epsilon $\epsilon$). Demonstrates that adding zero to a constant yields exactly the original constant ($1.0 + 0.0 \equiv 1.0$).
 
 ### 5. Compilers & Bytecode (bytecode.py)
