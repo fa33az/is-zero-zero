@@ -1,0 +1,2 @@
+[console_scripts]
+is-zero-zero = is_zero_zero.cli:main

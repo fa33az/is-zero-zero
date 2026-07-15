@@ -1,0 +1,107 @@
+Metadata-Version: 2.4
+Name: is-zero-zero
+Version: 0.1.0
+Summary: An overengineered Python library and verification engine proving that 0 == 0 in dozens of ways.
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: rich>=13.0.0
+Requires-Dist: numpy>=1.20.0
+Requires-Dist: scipy>=1.7.0
+Requires-Dist: sympy>=1.9
+
+# is-zero-zero
+
+> *"The definitive, multi-disciplinary, and highly overengineered proof suite verifying the mathematical, logical, and structural equivalence of $0 \equiv 0$."*
+
+[![Python Version](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)](https://github.com/)
+
+---
+
+## Executive Summary
+
+In contemporary computer science and pure mathematics, the equivalence of the identity element (zero) to itself is often taken for granted as a primitive axiom. `is-zero-zero` challenges this complacency. By utilizing advanced computational frameworks, this library exposes zero to rigorous validations across multiple paradigms, ensuring that no cosmic bit-flips or mathematical anomalies have compromised the foundation of modern arithmetic.
+
+This is the peak of "gabut" (killing time) projects, developed with absolute technical seriousness, industrial-grade software patterns, and theoretical depth.
+
+---
+
+## Architectural Breakdown
+
+The framework delegates verification to specialized **Prover Agents**, structured under a pluggable discovery architecture:
+
+### 1. Arithmetic & Mathematical Analysis (`is_zero_zero.provers.arithmetic`)
+- **Additive Inverse Subtraction**: Formally computes $0 - 0 = 0$.
+- **Symbolic Limits**: Employs `sympy` to evaluate $\lim_{x \to 0} x$ and prove two-sided continuity.
+- **Trivial Matrix Determinant**: Verifies that the determinant of a $2 \times 2$ zero matrix ($ad - bc$) is exactly zero using `numpy` linear algebra routines.
+- **Peano Axiomatics**: Constructs natural numbers using Peano induction to prove reflexivity.
+
+### 2. Propositional & Boolean Logic (`is_zero_zero.provers.logical`)
+- **Bitwise Operators**: Ensures bitwise identities hold: $0 \& 0$, $0 | 0$, $0 \oplus 0$, and $\sim(-1)$ all resolve to binary zeroes.
+- **Propositional Reflexivity**: Evaluates boolean representations (`False == False`) and zero-value casting.
+- **De Morgan Logic Negations**: Validates De Morgan’s Laws ($\neg(A \lor B) \equiv \neg A \land \neg B$) yielding zero-equivalence.
+
+### 3. CPython Identity & Memory Layout (`is_zero_zero.provers.identity`)
+- **CPython Integer Cache**: Tests memory-level singleton caching for small integers.
+- **Address Comparison**: Evaluates raw memory pointers (`id()`) of literal zeroes.
+- **Hash Invariance**: Asserts that `hash(0)` is consistently `0`.
+
+### 4. Floating Point Operations & IEEE-754 (`is_zero_zero.provers.floating_point`)
+- **Negative Zero Equivalence**: Proves that $+0.0 \equiv -0.0$ despite their differing sign bit patterns.
+- **Machine Epsilon Bounds**: Evaluates rounding bounds to prove $1.0 + 0.0 \equiv 1.0$.
+
+### 5. Compiler Optimization & AST (`is_zero_zero.provers.bytecode`)
+- **Peephole Constant Folding**: Disassembles CPython bytecode to verify that the compiler folds the expression `0 == 0` into a static constant `True` at compile-time.
+- **AST Parsing**: Inspects syntax trees to verify grammatical structure.
+
+### 6. Abstract Algebra (`is_zero_zero.provers.algebraic`)
+- **Additive Group Identity**: Validates the uniqueness of the identity element in $(\mathbb{Z}, +)$.
+- **Ring Isomorphism**: Constructs mapping homomorphisms between trivial rings $\{0\}$.
+
+### 7. Statistical Hypothesis Testing (`is_zero_zero.provers.statistical`)
+- **Kolmogorov-Smirnov Test**: Executes a two-sample KS test on two populations of zeroes, proving they belong to identical distributions ($p$-value $= 1.0$).
+- **Variance Analysis**: Proves that the second statistical moment of a zero dataset is exactly $0.0$.
+
+### 8. Quantum Mechanics (`is_zero_zero.provers.quantum`)
+- **State Vector Measurement**: Simulates a single qubit state vector initialized in ground state $|0\rangle$, projecting measurement probability $P(0) = 1.0$.
+
+### 9. Machine Learning (`is_zero_zero.provers.neural`)
+- **Gradient Descent Convergence**: Trains a single-neuron feedforward network using gradient descent to learn the zero-mapping. The converged model predicts $f(0) \approx 0$ within numerical tolerance.
+
+---
+
+## Installation
+
+Ensure you have Python 3.8+ installed. Install the package and its requirements:
+
+```bash
+pip install -r requirements.txt
+pip install -e .
+```
+
+---
+
+## Running the Suite
+
+To run all mathematical verification tests and view the premium CLI dashboard:
+
+```bash
+is-zero-zero
+```
+
+Alternatively, run the module directly:
+
+```bash
+python -m is_zero_zero.cli
+```
+
+---
+
+## Testing
+
+To run the automated verification unit tests:
+
+```bash
+pytest tests/
+```
