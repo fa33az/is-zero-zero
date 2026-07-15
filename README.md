@@ -59,9 +59,22 @@ Below is the detailed breakdown of the 20 supported prover strategies:
 * **Two-Sample Kolmogorov-Smirnov Test**: Executes a non-parametric two-sample Kolmogorov-Smirnov test using `scipy.stats` on zero-valued vectors to prove they belong to identical continuous distributions ($p\text{-value} = 1.0$).
 * **Zero-Variance Analysis**: Computes the second statistical moment (variance) of a zero-filled dataset, proving that there is no variance ($0.0$) or deviation from the mean.
 
-### 8. Quantum Mechanics & Machine Learning (quantum.py, neural.py)
+### 8. Quantum Mechanics & Computing (quantum.py)
 * **Quantum Qubit Measurement**: Simulates a single qubit state vector initialized in the ground state $|0\rangle$, and measures the state using projection matrices to verify that the collapsed state collapses to zero with a probability of $1.0$.
+
+### 9. Connectionist Machine Learning (neural.py)
 * **Neural Network Convergence**: Trains a single-neuron feedforward network using Gradient Descent to learn the mapping $f(x) = 0 \cdot x = 0$. After weights ($w$) and bias ($b$) converge to zero, evaluates the model at $x=0$ to assert output zero within floating point tolerances.
+
+### 10. Thermodynamics & Special Relativity (physics.py)
+* **Third Law of Thermodynamics**: Verifies that the residual entropy $S_0$ of a pure crystalline substance at absolute zero temperature $T = 0\text{ K}$ is exactly zero.
+* **Special Relativity Time Dilation**: Evaluates time dilation and Lorentz factor equations at rest velocity $v = 0$ to prove time dilation difference is identically zero.
+
+### 11. Network & Blockchain Protocols (network.py)
+* **Socket Ephemeral Port Zero**: Asserts the TCP/IP wildcard binding where request port `0` triggers dynamic ephemeral port allocation on the OS kernel, proving requested port parameter remains zero.
+* **Bitcoin Genesis Block**: Fetches the Genesis Block (block #0) from a live public block explorer API (with offline local fallback) to prove block height is exactly zero.
+
+### 12. Esoteric Languages (esoteric.py)
+* **Brainfuck Interpreter**: Implements a complete Brainfuck interpreter in Python to execute code that outputs a null byte (value `0`), proving identity through esoteric execution.
 
 ---
 

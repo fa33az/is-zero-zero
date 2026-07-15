@@ -5,8 +5,8 @@ from is_zero_zero.provers.base import BaseProver
 
 def test_prover_discovery():
     engine = VerificationEngine()
-    # We expect a good set of provers to be loaded (we implemented about 17 subclasses)
-    assert len(engine.provers) >= 10, f"Expected at least 10 provers, found {len(engine.provers)}"
+    # We expect a good set of provers to be loaded (we implemented 25 subclasses)
+    assert len(engine.provers) >= 20, f"Expected at least 20 provers, found {len(engine.provers)}"
 
 
 def test_all_provers_prove_zero_equivalence():
@@ -28,3 +28,4 @@ def test_engine_summary():
     assert summary["success_rate_percent"] == 100.0
     assert summary["total_execution_time_ms"] > 0
     assert "Arithmetic" in summary["paradigms_covered"]
+    assert "Thermodynamics" in summary["paradigms_covered"]

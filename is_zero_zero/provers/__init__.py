@@ -33,6 +33,15 @@ from is_zero_zero.provers.statistical import (
 )
 from is_zero_zero.provers.quantum import QuantumZeroStateProver
 from is_zero_zero.provers.neural import NeuralNetworkIdentityProver
+from is_zero_zero.provers.physics import (
+    ThermodynamicsProver,
+    SpecialRelativityProver
+)
+from is_zero_zero.provers.network import (
+    SocketPortZeroProver,
+    BitcoinGenesisBlockProver
+)
+from is_zero_zero.provers.esoteric import BrainfuckInterpreterProver
 
 __all__ = [
     "BaseProver",
@@ -57,4 +66,9 @@ __all__ = [
     "VarianceZeroProver",
     "QuantumZeroStateProver",
     "NeuralNetworkIdentityProver",
+    "ThermodynamicsProver",
+    "SpecialRelativityProver",
+    "SocketPortZeroProver",
+    "BitcoinGenesisBlockProver",
+    "BrainfuckInterpreterProver",
 ]
